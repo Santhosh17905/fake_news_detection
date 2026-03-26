@@ -1,0 +1,59 @@
+# =========================
+
+# PYTHON
+
+# =========================
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.so
+
+# Virtual Environment
+
+myenv/
+env/
+ENV/
+.venv/
+
+# =========================
+
+# JUPYTER NOTEBOOK
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# MODEL FILES (LARGE FILES)
+
+# =========================
+
+models/*.pkl
+models/*.pt
+models/*.bin
+
+# (Optional: keep if you want to track models)
+
+# !models/model.pkl
+
+# !models/vectorizer.pkl
+
+# =========================
+
+# DATA FILES
+
+# ==========
+# virtual env
+myenv/
+venv/
+
+# dataset
+data/
+
+# python
+__pycache__/
+*.pyc
